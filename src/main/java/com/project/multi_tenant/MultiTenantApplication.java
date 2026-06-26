@@ -8,6 +8,7 @@ public class MultiTenantApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(MultiTenantApplication.class, args);
+        System.out.println("testing");
     }
 
 }
